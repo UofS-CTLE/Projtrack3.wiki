@@ -1,0 +1,4 @@
+**Git** is a version control system that works on just about every operating system that is currently in use. Guides for downloading the command-line tools (and for some systems a GUI), as well as more comprehensive guides, can be found at [Git](www.git-scm.com).
+
+## Branching
+An important detail to keep in mind for this project is that the codebase is being actively modified by a team. Git *will not* make assumptions as to what changes are the desired changes for the final version of the project. As a result, Git provides a system for making concurrent changes without interfering in the work of the other contributors. **Every time** you intend to make any kind of change to the source code, run `git branch [branch-name]` and `git checkout [branch-name]`. Continue to periodically commit your changes and run `git push orgin [branch-name]`. Once you've finished making changes, refer to [GitHub Pull Requests].
