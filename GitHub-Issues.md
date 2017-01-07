@@ -1,0 +1,1 @@
+GitHub provides a system called Issues which allows for anyone with access to a repository to place bug reports, request features, ask questions, or start conversations about the project.
