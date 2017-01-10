@@ -1,0 +1,1 @@
+sqlite provides a set of utilities for backing up datbases. In an environment where sqlite3 is installed, run `sqlite3 db.sqlite3`. When in the sqlite environment, run `.backup backup_[date].sq3`. This will create a backup image of the database that can then be downloaded for safekeeping.
