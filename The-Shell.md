@@ -1,0 +1,1 @@
+As of the initial Alpha release, management functions are handled by a wrapper script `build.sh` that simplifies processes such as cleaning, making migrations, running tests, and running those tasks in a series.
