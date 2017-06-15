@@ -1,0 +1,1 @@
+Starting in release 3.0.3-beta.6, Projtrack3 now includes a RESTful API for interacting with the back end of the system from any HTTP-enabled application. Included in this release is an example Android application, DroidTrack, which is distributed as an Android Studio project. This implements HTTP functions designed to allow interaction with the server-side API.
