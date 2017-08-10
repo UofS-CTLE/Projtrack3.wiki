@@ -1,0 +1,1 @@
+This page marks the homepage of the user manual as opposed to the programmer's manual.
