@@ -1,2 +1,3 @@
 Welcome to the Projtrack3 wiki!
-*[User Manual](https://github.com/cyclerdan/Projtrack3/wiki/Using-Projtrack)
+
+* [User Manual](https://github.com/cyclerdan/Projtrack3/wiki/Projtrack)
