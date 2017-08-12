@@ -21,4 +21,4 @@ h1 {
 }
 ```
 <br>
-A more detailed overview of CSS can be found at [W3Schools](www.w3schools.com/css/).
+A more detailed overview of CSS can be found at [W3Schools](https://www.w3schools.com/css/).
