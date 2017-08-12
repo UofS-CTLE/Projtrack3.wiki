@@ -1,0 +1,1 @@
+Javascript is a scripting language that gives web pages the ability to appear to change after they've been initially loaded from the server.
