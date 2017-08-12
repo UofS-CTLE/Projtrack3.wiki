@@ -1,1 +1,3 @@
-sqlite provides a set of utilities for backing up datbases. In an environment where sqlite3 is installed, run `sqlite3 db.sqlite3`. When in the sqlite environment, run `.backup backup_[date].sq3`. This will create a backup image of the database that can then be downloaded for safekeeping.
+The `build.sh` script includes a function to back up and/or restore the datebase. The script is self-documenting, but the backup script should be run with the command `./build.sh backup`.
+
+For more information on the build script, run `./build.sh` without arguments or refer to the [Build Script wiki page.](https://github.com/cyclerdan/Projtrack3/wiki/The-Build-Script)
