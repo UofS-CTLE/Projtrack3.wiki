@@ -1,1 +1,5 @@
 [Backing up the Database](https://github.com/cyclerdan/Projtrack3/wiki/Backing-up-the-Database)
+
+[The Unix Shell](https://github.com/cyclerdan/Projtrack3/wiki/The-Shell)
+
+[Updating in Production](https://github.com/cyclerdan/Projtrack3/wiki/Updating-in-Production)
