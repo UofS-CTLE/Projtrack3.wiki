@@ -1,1 +1,1 @@
-GitHub provides a system called Issues which allows for anyone with access to a repository to place bug reports, request features, ask questions, or start conversations about the project.
+GitHub provides a system called Issues which allows for anyone with access to a repository to place bug reports, request features, ask questions, or start conversations about the project. The **Issues** tab contains the full list of currently-open issues, which may be added to or edited by a contributor to the repository.
