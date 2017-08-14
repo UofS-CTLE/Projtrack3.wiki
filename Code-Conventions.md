@@ -4,13 +4,13 @@ This guide is intended to optimize readability throughout the project. If we're 
 
 It is *imperative* that variable/class/method/function names be adequately descriptively named.
 
-| Public Class Method   | method_name    |
-|-----------------------|----------------|
-| Private Class Method  | _method_name   |
-| Internal Class Method | __methodname__ |
-| Class Variable        | variable_name  |
-| Class Name            | ClassName      |
-| File Name             | file_name      |
+| Public Class Method   | method_name      |
+|-----------------------|------------------|
+| Private Class Method  | `_method_name`   |
+| Internal Class Method | `__methodname__` |
+| Class Variable        | `variable_name`  |
+| Class Name            | `ClassName`      |
+| File Name             | `file_name`      |
 
 ## Tabbing
 **All** files should be submitted with 4-space tabs. At no time should **tab** ('\t') characters be used in source code. The whitespace-delimited syntax of the Python language introduces serious problems if all contributors to the project are not using uniform spacing.
