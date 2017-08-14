@@ -7,3 +7,5 @@
 [The Unix Shell](https://github.com/cyclerdan/Projtrack3/wiki/The-Shell)
 
 [Updating in Production](https://github.com/cyclerdan/Projtrack3/wiki/Updating-in-Production)
+
+[The Build Script](https://github.com/cyclerdan/Projtrack3/wiki/The-Build-Script)
