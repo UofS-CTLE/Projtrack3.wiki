@@ -1,5 +1,8 @@
 This guide is intended to optimize readability throughout the project. If we're all using the same coding style (or at least similar coding style), it will minimize the number of comments we need to make in the project. Additionally, a clear convention for naming and source code layout will reduce the amount of time necessary to read through team members' code.
 
+## Python Version
+The production server environment is running an installation of Python 2. *HOWEVER*, this repository should make an effort to use fully backward-compatible Python 3 for compatibility and relevance purposes.
+
 ## Naming
 
 It is *imperative* that variable/class/method/function names be adequately descriptively named.
