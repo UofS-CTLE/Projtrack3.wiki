@@ -1,1 +1,3 @@
-The active semester is located in `projtrack3/ctleweb/ctleweb/settings.py` as semester. It is stored as an integer that refers to the current semester's id in the database. When switching to a new semester, simply increment that value ON THE PRODUCTION SERVER. If you change it locally, the changes will not copy.
+The active semester is represented by a single row in the database labelled CurrentSemester. To change this, you simply edit that field on the admin page and change its `semester` value to the current semester.
+
+**DO NOT CREATE A NEW CurrentSemester OBJECT. THAT WILL BREAK EVERYTHING. EDIT THE OLD ONE.**

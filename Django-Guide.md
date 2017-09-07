@@ -10,3 +10,5 @@ Additionally, the `build.sh` script encapsulates these commands in a single
 ./build.sh all
 ```
 command which will make all database migrations, run all unit tests, and create a new superuser.
+
+The main documentation for Django is located at [Django Docs](https://docs.djangoproject.com/en/1.10/intro)
