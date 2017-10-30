@@ -7,7 +7,6 @@ CSS stands for **C**ascading **S**tyle **S**heets. A CSS document is referred to
 <link rel="stylesheet" href="{% static "projtrack/[name].css" %}">
 ```
 in the `<head></head>` section of your template.
-<br>
 CSS is simply a series of directives to the web browser in the format
 ```
 tag {
@@ -20,5 +19,4 @@ h1 {
 	color: red;
 }
 ```
-<br>
 A more detailed overview of CSS can be found at [W3Schools](http://www.w3schools.com/css/).

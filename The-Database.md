@@ -11,7 +11,13 @@ Clients are groups of information identifying the faculty/staff/student associat
 This is an attribute of `Client` used for identifying which department projects are associated with.
 
 ## Semesters
+
+This is a `Project` attribute denoting periods of time in which projects occur. We use 'Semester' as our term.
+
 ## Types
+
+This indicates the category of the task, such as video production, software development, documentation write-up, or others.
+
 ## Users
 
 This model is used for associating developers with projects, as well as backing the login system.

@@ -1,4 +1,4 @@
-The `/ctleweb/` directory includes a *nix-type shell script to simplify otherwise heavy command-line tasks. The script may be run by calling `./build.sh` from a Bourne-compatible shell (`bash`, `sh`, `zsh`). This will print out the following guide on the syntax:
+The `ctleweb/` directory includes a *nix-type shell script to simplify otherwise heavy command-line tasks. The script may be run by calling `./build.sh` from a Bourne-compatible shell (`bash`, `sh`, `zsh`). This will print out the following guide on the syntax:
 ```
 ./build.sh [command]
     clean: cleans out all non-source files

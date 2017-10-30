@@ -1,1 +1,1 @@
-The official Python 3 documentations can be found [here](https://docs.python.org/3/).
+The official Python 3 documentation can be found [here](https://docs.python.org/3/).
