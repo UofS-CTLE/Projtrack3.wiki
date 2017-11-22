@@ -36,4 +36,3 @@ Moves the current HEAD to the branch, commit, or tag specified in the argument.
 
 To commit your code is to take changes that you've made to your version of the codebase and add them on to the version existing in the remote repository. In the interest of making certain that all changes are well-documented, **proper and detailed commit messages are imperative**.
 ***
-
