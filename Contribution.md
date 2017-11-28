@@ -2,7 +2,7 @@ This manual is written for future maintainers of the codebase who may have no pr
 
 [Python Crash Course](https://github.com/cyclerdan/Projtrack3/wiki/Python-Crash-Course)
 
-[Git Functions](https://github.com/cyclerdan/Projtrack3/wiki/Git-Functions)
+[Git Guide](https://github.com/cyclerdan/Projtrack3/wiki/Git-Guide)
 
 [Code Conventions](https://github.com/cyclerdan/Projtrack3/wiki/Code-Conventions)
 
