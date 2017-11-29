@@ -3,13 +3,13 @@ Projtrack3 is a ground-up rewrite of earlier project-tracking software, develope
 ### Dependencies
 * Python >= 2.7.13
 * Django >= 1.10.5
-The system works most effectively with a Linux-based environment using a Bourne-compatible shell (`bash`, `zsh`, etc.).
+  The system works most effectively with a Linux-based environment using a Bourne-compatible shell (`bash`, `zsh`, etc.).
 
 [Changing the Active Semester](https://github.com/cyclerdan/Projtrack3/wiki/Changing-the-Active-Semester)
 
 [The Database](https://github.com/cyclerdan/Projtrack3/wiki/The-Database)
 
-[Backing up the Database](https://github.com/cyclerdan/Projtrack3/wiki/Backing-up-the-Database)
+[Backup/Restore the Database](https://github.com/cyclerdan/Projtrack3/wiki/Backing-up-the-Database)
 
 [The Unix Shell](https://github.com/cyclerdan/Projtrack3/wiki/The-Shell)
 
