@@ -1,4 +1,4 @@
-Django handles CSS, JavaScript, and images as static web content. This means that simply putting a stylesheet in the project directory and linking it as normal **will not work.** The `projtrack/` project directory contains a folder named `static/`. Any files that are required by any pages in the project should be stored in ths directory under `projtrack/`.
+Django handles CSS, JavaScript, and images as static web content. This means that simply putting a stylesheet in the project directory and linking it as normal **will not work.** The `projtrack/` project directory contains a folder named `static/`. Any files that are required by any pages in the project should be stored in this directory under `projtrack/`.
 
 ## CSS
 CSS stands for **C**ascading **S**tyle **S**heets. A CSS document is referred to in a Django project by including
