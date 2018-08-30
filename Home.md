@@ -30,7 +30,7 @@ to start the development server running.
 ### Getting Started
 Ensure that **git**, **python**, and **pip** are present on your system. If they are, run
 ```
-$ sudo pip install django
+$ pip install --user django
 $ git clone https://github.com/cyclerdan/Projtrack3.git
 ```
 to set up the project and
